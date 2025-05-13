@@ -64,6 +64,6 @@ Para obtener las credenciales: MER_API.py
 
 - DUO_to_SIEM.py
 
-En este script lo más curioso, es que no pudo programarlo cada 5 minutos. Lo que tuve que hacer es programar que se ejecutara cada 5 minutos, pero hacer una búsqueda de todos los eventos habidos hace 7 minutos. No se por qué motivo, al hacer la petición por api, hay un delay de 2 minutos entre que sucede un evento y aparece en la petición de búsqueda por API.
+En este script lo más curioso, es que no pude programarlo cada 5 minutos. Lo que tuve que hacer es programar que se ejecutara cada 5 minutos, pero hacer una búsqueda de todos los eventos habidos hace 7 minutos. No se por qué motivo, al hacer la petición por api, hay un delay de 2 minutos entre que sucede un evento y aparece en la petición de búsqueda por API.
 
 Para obtener las credenciales: DUO_API.py
