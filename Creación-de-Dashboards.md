@@ -16,6 +16,7 @@ Una vez en el menú de edición, podemos seleccionar los campos que queramos que
 
 Además, yo desactivo esta opción:
 ![Sin título](https://github.com/user-attachments/assets/38276508-8807-4c98-97de-5c8b8b5cfb13)
+
 Para no ver todos los mensajes abiertos, lo cual es horroroso a nivel visual.
 
 Una vez le damos a “Update widget”, le tendremos que dar a “Save”, añadir un nombre y listo.
