@@ -39,6 +39,7 @@ Y aquí los tenemos. Podemos modificar la búsqueda en Umbrella a nuestro gusto 
 Para obtener las credenciales: UMB_API.py
 
 
+
 - EDR_to_SIEM.py
 
 Aquí otra vez nos encontramos con las categorías por las que queremos filtrar. Esta vez, volvemos a especificar los tipos de eventos por los cuales queramos filtrar:
@@ -52,11 +53,13 @@ Esta vez solo hará falta aplicar un URL Decode. Lo mismo, aplicamos los filtros
 Para obtener las credenciales: EDR_API.py
 
 
+
 - MER_to_SIEM.py
 
 En este lo único que hice diferente, fue agrupar los eventos por “signature” y “message”, ya que, de no hacerlo, se reportan un montón de eventos.
 
 Para obtener las credenciales: MER_API.py
+
 
 
 - DUO_to_SIEM.py
