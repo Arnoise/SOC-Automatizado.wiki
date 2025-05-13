@@ -1,0 +1,1 @@
+Una guía de cómo se instaló Graylog en una máquina AWS, además de su configuración para la ingesta de logs de las diferentes herramientas de Cisco y la creación de notificaciones.
