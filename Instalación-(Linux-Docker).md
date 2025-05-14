@@ -3,6 +3,7 @@ Una vez ya tenemos los logs fuera de Graylog, podemos seguir con la creación de
  
 
 Esta vez creé una máquina virtual con Ubuntu 20.04 en vSphere, porque voy a necesitar que esté encendida 24/7:
+
 ![Sin título](https://github.com/user-attachments/assets/aed23fbb-baa2-4564-a967-c9ccaa6053fb)
 
 Una vez instalada y configurada la máquina, se procede con la instalación de Shuffle. Como es una instalación relativamente sencilla, dejo la guía del propietario:
