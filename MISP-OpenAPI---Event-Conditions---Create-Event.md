@@ -8,6 +8,7 @@ Antes de ponernos a ello, deberemos obtener una AuthKey para poder usar la API. 
 ![Sin título](https://github.com/user-attachments/assets/53e9cd35-c75b-4cb8-873e-98419059b536)
 
 Antes de seguir, me detengo un momento para explicar que añadí un condicionante para diferenciar entre eventos de phishing o malware:
+
 ![imagen](https://github.com/user-attachments/assets/7b03a5d5-4d8c-44c9-9b32-81579abeaf6d)
 
 ![Sin título](https://github.com/user-attachments/assets/bf67ed94-c176-4987-a17e-fce4d6ef22da)
@@ -20,6 +21,7 @@ Además, añado un script en Python para obtener la IP del dominio:
 Aquí el "Code": IP_From_Malware_Domain.py
 
 Y ya por último el evento:
+
 ![Sin título](https://github.com/user-attachments/assets/f181e692-305c-495b-8655-93eb08da412f)
 
 Aquí adjunto el "Body": MISP_Event_Malware | MISP_Event_Phishing
