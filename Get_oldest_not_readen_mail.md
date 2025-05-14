@@ -13,6 +13,7 @@ El "body" del correo, aparece codificado en "html", lo que destroza por completo
 Pero antes de seguir con la solución a este problema, introduciré las variables y condicionantes que podemos usar en Shuffle.
 
 Para probar, añado un “repeat back to me”, que básicamente nos devuelve el valor que le especifiquemos:
+
 ![Sin título](https://github.com/user-attachments/assets/57ab2de6-cc72-44fa-b953-f0096160ddff)
 
 En este caso, el “status” que nos devuelve la aplicación de Outlook al hacer la petición mencionada al inicio de este capítulo. La variable se puede autocompletar si le damos al botón “+”. Este abrirá un desplegable en el que encontraremos todas las aplicaciones conectadas previamente a dicho nodo, y todos los campos que podemos elegir (si mantenemos el ratón encima de cada campo, nos mostrará el valor de la última ejecución, así nos podemos hacer una idea de qué contienen).
