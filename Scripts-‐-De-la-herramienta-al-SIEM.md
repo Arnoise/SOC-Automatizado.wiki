@@ -23,7 +23,7 @@ Ahora vamos a repasar qué hace cada script. No sin antes recomendar seguir un o
 
 Me parece que los scripts se explican bastante bien por lo que creo que se pueden entender si se conoce un poco del lenguaje Python. Por lo que me centraré en mostrar pequeños detalles que quizás si necesiten de una explicación por la manera que tiene Cisco de hacer las cosas. Vamos allá.
 
-- UMB_to_SIEM.py
+⬇️ [UMB_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/UMB_to_SIEM.py)
 
 En la siguiente línea:
 logs_url = 'https://api.umbrella.com/reports/v2/activity?from=-5minutes&to=now&limit=4999&verdict=blocked&policycategories=65,64,150,110,61,66,67,108,68,109&timezone=EUROPE%2fMADRID'
