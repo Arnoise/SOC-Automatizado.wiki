@@ -4,7 +4,7 @@ Ninguno me convencía, aunque debido a que uso Outlook, pensé un usar Power Aut
 
 Sin embargo, lo que acabé haciendo, es programar un script en python que usa la API del propio Shuffle, para ejecutar un Workflow, y, una vez ha terminado, volver a ejecutarlo. Así nos aseguramos de que se ejecute de una manera secuencial (por tal de no procesar el mismo correo varias veces):
 
-Loop_Graylog-UMB-dns.py
+⬇️ [Loop_Graylog-UMB-dns.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/Loop_Graylog-UMB-dns.py)
 
 Para encontrar la API Key de Shuffle:
 ![Sin título](https://github.com/user-attachments/assets/27c32f1d-99a8-4039-a635-3929c5a07e4c)
