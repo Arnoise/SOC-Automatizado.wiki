@@ -2,13 +2,13 @@ Después de crear el ticket en el Jira, voy a crear el mensaje de Outlook y, lue
 
 ![Sin título](https://github.com/user-attachments/assets/3ceea1bd-6d43-45d6-9af8-b3cad776ecc2)
 
-Aquí adjunto el "Code": [Defang_Domain.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/Defang_Domain.py)
+Aquí adjunto el "Code": ⬇️ [Defang_Domain.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/Defang_Domain.py)
 
 Ahora podemos crear el mensaje que será el que enviaremos al cliente:
 
 ![Sin título](https://github.com/user-attachments/assets/46211888-0ccf-48bd-8e43-9b5de67e13d8)
 
-Aquí adjunto el "Body": [Outlook_Message_Body](https://github.com/Arnoise/SOC-Automatizado/raw/main/OUTLOOK_Message_Body.txt)
+Aquí adjunto el "Body": ⬇️ [Outlook_Message_Body](https://github.com/Arnoise/SOC-Automatizado/raw/main/OUTLOOK_Message_Body.txt)
 
 En este Workflow, no envío el correo al cliente por si al revisar el caso, quiero añadir algo mas.
 
