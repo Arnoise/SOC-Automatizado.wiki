@@ -61,7 +61,7 @@ Luego añadimos nombre y descripción. Importante que, una vez creado, lo busque
 
 ### Agrupación de Eventos Duplicados
 
-Por último, quise agrupar eventos idénticos. Para ello hice el siguiente script en python: [Link_Related_Issues.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/Link_Related_Issues.py)
+Por último, quise agrupar eventos idénticos. Para ello hice el siguiente script en python: ⬇️ [Link_Related_Issues.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/Link_Related_Issues.py)
 
 En este script defino las variables por las cuales hará una búsqueda en el propio Jira usando la API. Si encuentra una incidencia que hace match (lo ordeno de mas antiguas a mas recientes), relaciona ésta con la nueva usando “relates to” (id= 10003) y actualiza el estado de la nueva incidencia para copiar el estado en el que se encuentra el ticket padre. Para así, la mas antigua sea la incidencia padre, y las nuevas que coinciden con la más antigua, los hijos.
 
