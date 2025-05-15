@@ -7,7 +7,7 @@
 - [Creación de los Extractores](./Creación-de-los-Extractores)
 - [Creación de Dashboards](./Creación-de-Dashboards)
 - [Servidor SMTP](./Servidor-SMTP)
-- [Configuración de la Notificació](./Configuración-de-la-Notificación)
+- [Configuración de la Notificación](./Configuración-de-la-Notificación)
 - [Definición de Eventos](./Definición-de-Eventos)
 
 ## 🔄 SOAR – Shuffle
