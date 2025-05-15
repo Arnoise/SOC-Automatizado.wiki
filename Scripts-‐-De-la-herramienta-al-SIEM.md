@@ -40,7 +40,7 @@ Para obtener las credenciales: ⬇️ [UMB_API.py](https://github.com/Arnoise/SO
 
 
 
-### ⬇️ [EDR_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/blob/main/EDR_to_SIEM.py)
+### ⬇️ [EDR_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/EDR_to_SIEM.py)
 
 Aquí otra vez nos encontramos con las categorías por las que queremos filtrar. Esta vez, volvemos a especificar los tipos de eventos por los cuales queramos filtrar:
 ![Sin título](https://github.com/user-attachments/assets/0d929e46-cf4e-492c-8c5c-dcf727aa3211)
@@ -50,20 +50,20 @@ En la url, encontraremos los “tid”:
 
 Esta vez solo hará falta aplicar un URL Decode. Lo mismo, aplicamos los filtros que queramos para crear la búsqueda con los incidentes que queramos mandar al siem y listo.
 
-Para obtener las credenciales: EDR_API.py
+Para obtener las credenciales: ⬇️ [EDR_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/EDR_API.py)
 
 
 
-- MER_to_SIEM.py
+### ⬇️ [MER_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/MER_to_SIEM.py)
 
 En este lo único que hice diferente, fue agrupar los eventos por “signature” y “message”, ya que, de no hacerlo, se reportan un montón de eventos.
 
-Para obtener las credenciales: MER_API.py
+Para obtener las credenciales: ⬇️ [MER_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/MER_API.py)
 
 
 
-- DUO_to_SIEM.py
+### ⬇️ [DUO_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/DUO_to_SIEM.py)
 
 En este script lo más curioso, es que no pude programarlo cada 5 minutos. Lo que tuve que hacer es programar que se ejecutara cada 5 minutos, pero hacer una búsqueda de todos los eventos habidos hace 7 minutos. No se por qué motivo, al hacer la petición por api, hay un delay de 2 minutos entre que sucede un evento y aparece en la petición de búsqueda por API.
 
-Para obtener las credenciales: DUO_API.py
+Para obtener las credenciales: [DUO_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/DUO_API.py)
