@@ -12,3 +12,14 @@ Este proyecto tiene como objetivo implementar un **SOC automatizado** utilizando
 - Mantener coste cero o mínimo usando herramientas gratuitas
 
 ---
+
+## ⚠️ Descarga de Scripts y Archivos Referenciados
+
+> Algunos enlaces en esta wiki apuntan a scripts .py o archivos de configuración incluidos en el repositorio principal.
+
+- Si haces clic directamente, el archivo se abrirá en el navegador.
+- Para descargarlo, haz clic derecho sobre el enlace y selecciona:
+    “Guardar enlace como…”.
+
+💡 También puedes descargarlos desde la terminal usando wget o curl:
+`wget https://github.com/Arnoise/SOC-Automatizado/raw/main/scripts/ejemplo.py`
