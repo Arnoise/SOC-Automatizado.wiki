@@ -24,6 +24,6 @@ Y ya por último el evento:
 
 ![Sin título](https://github.com/user-attachments/assets/f181e692-305c-495b-8655-93eb08da412f)
 
-Aquí adjunto el "Body": [MISP_Event_Malware](https://github.com/Arnoise/SOC-Automatizado/raw/main/MISP_Event_Malware.txt) | [MISP_Event_Phishing](https://github.com/Arnoise/SOC-Automatizado/raw/main/MISP_Event_Phishing.txt)
+Aquí adjunto el "Body": ⬇️ [MISP_Event_Malware](https://github.com/Arnoise/SOC-Automatizado/raw/main/MISP_Event_Malware.txt) | ⬇️ [MISP_Event_Phishing](https://github.com/Arnoise/SOC-Automatizado/raw/main/MISP_Event_Phishing.txt)
 
 Estos eventos se generan siguiendo las instrucciones de MISP, las cuales, exigen una serie de “tags” para clasificar cada incidencia. Nosotros en este caso, automatizamos la creación de eventos, pero la publicación de estos la hacemos manual.
