@@ -9,6 +9,6 @@ Este proyecto tiene como objetivo implementar un **SOC automatizado** utilizando
 - Implementar un SIEM funcional para ingesta y análisis de logs (Graylog)
 - Automatizar respuestas a incidentes con workflows en Shuffle
 - Integración con Jira, Webex, Outlook, MISP y más
-- Mantener coste cero o mínimo usando herramientas libres
+- Mantener coste cero o mínimo usando herramientas gratuitas
 
 ---
