@@ -12,7 +12,7 @@ Para crear la notificación de Webex, añado una aplicación “Http” en Shuff
 
 ![Sin título](https://github.com/user-attachments/assets/d45c7823-664b-4dd6-96b6-a6fe42ee4c5e)
 
-En el "Body" será donde especificaremos el ID de la sala creada con el Bot en ella. Aquí lo adjunto: [Webex_Notification](https://github.com/Arnoise/SOC-Automatizado/raw/main/WEBEX_Notification.txt)
+En el "Body" será donde especificaremos el ID de la sala creada con el Bot en ella. Aquí lo adjunto: ⬇️ [Webex_Notification](https://github.com/Arnoise/SOC-Automatizado/raw/main/WEBEX_Notification.txt)
 
 Una vez probemos, los notificaciones se verán de esta manera:
 
