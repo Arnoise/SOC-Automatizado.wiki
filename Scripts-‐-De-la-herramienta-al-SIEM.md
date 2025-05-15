@@ -23,6 +23,8 @@ Ahora vamos a repasar qué hace cada script. No sin antes recomendar seguir un o
 
 Me parece que los scripts se explican bastante bien por lo que creo que se pueden entender si se conoce un poco del lenguaje Python. Por lo que me centraré en mostrar pequeños detalles que quizás si necesiten de una explicación por la manera que tiene Cisco de hacer las cosas. Vamos allá.
 
+---
+
 ### ⬇️ [UMB_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/UMB_to_SIEM.py)
 
 En la siguiente línea:
@@ -38,7 +40,7 @@ Y aquí los tenemos. Podemos modificar la búsqueda en Umbrella a nuestro gusto 
 
 Para obtener las credenciales: ⬇️ [UMB_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/UMB_API.py)
 
-
+---
 
 ### ⬇️ [EDR_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/EDR_to_SIEM.py)
 
@@ -52,7 +54,7 @@ Esta vez solo hará falta aplicar un URL Decode. Lo mismo, aplicamos los filtros
 
 Para obtener las credenciales: ⬇️ [EDR_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/EDR_API.py)
 
-
+---
 
 ### ⬇️ [MER_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/MER_to_SIEM.py)
 
@@ -60,7 +62,7 @@ En este lo único que hice diferente, fue agrupar los eventos por “signature�
 
 Para obtener las credenciales: ⬇️ [MER_API.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/MER_API.py)
 
-
+---
 
 ### ⬇️ [DUO_to_SIEM.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/DUO_to_SIEM.py)
 
