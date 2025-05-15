@@ -9,7 +9,7 @@ Se puede encontrar más información al respecto en el archivo “.env” que se
 ![Sin título](https://github.com/user-attachments/assets/87800b93-7aff-4d9c-b9d0-4ef5e343aea8)
 
 Ahora creamos el script y lo programamos para que se ejecute a las 02:00 AM cada 3 días usando crontab:
-Adjunto script: clear_shuffle_cache.sh
+Adjunto script: ⬇️ [clear_shuffle_cache.sh](https://github.com/Arnoise/SOC-Automatizado/raw/main/clear_shuffle_cache.sh)
 
 ![Sin título](https://github.com/user-attachments/assets/6f17fed3-fd9a-40d1-8f91-89aaad688199)
 
