@@ -18,7 +18,7 @@ Antes de seguir, me detengo un momento para explicar que añadí un condicionant
 Además, añado un script en Python para obtener la IP del dominio:
 ![Sin título](https://github.com/user-attachments/assets/9961bb00-9cdf-4da3-9edb-49237d1b0342)
 
-Aquí el "Code": [IP_From_Malware_Domain.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/IP_From_Malware_Domain.py)
+Aquí el "Code": ⬇️ [IP_From_Malware_Domain.py](https://github.com/Arnoise/SOC-Automatizado/raw/main/IP_From_Malware_Domain.py)
 
 Y ya por último el evento:
 
