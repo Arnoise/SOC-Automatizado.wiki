@@ -13,6 +13,7 @@ Aquí adjunto el "Body": [Outlook_Message_Body](https://github.com/Arnoise/SOC-A
 En este Workflow, no envío el correo al cliente por si al revisar el caso, quiero añadir algo mas.
 
 Y, por último, marcar el mensaje procesado (el que recibimos de Graylog, nuestro SIEM) como leído:
+
 ![Sin título](https://github.com/user-attachments/assets/3c3c24fe-bd77-4d09-b71a-265b699efc58)
 
 Hay que especificar el id del mensaje que obtenemos en nuestro primer paso del Workflow, en el '[Capítulo 4](https://github.com/Arnoise/SOC-Automatizado/wiki/Get_oldest_not_readen_mail)'.
